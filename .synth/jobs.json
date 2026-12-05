@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-corymbia-aparrerinja",
+      "kind": "compile",
+      "source": "source/corymbia-aparrerinja.vibe",
+      "out": "dist/corymbia-aparrerinja.hmc"
+    }
+  ]
+}
